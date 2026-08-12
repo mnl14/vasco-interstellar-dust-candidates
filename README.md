@@ -2,7 +2,7 @@
 
 Multi-wavelength characterization of 218 VASCO "vanishing star" candidates to assess interstellar dust extinction as an explanatory mechanism, using 2MASS cross-matching, dust distance mapping, and ISM phase classification.
 
-![Star field with vanishing candidates](figures/Vecinas:%20151-153-156-158-160-162-165-166-168-169-170-172-176-177-180-196.png)
+![Star field with vanishing candidates](figures/Vecinas%3A%20151-153-156-158-160-162-165-166-168-169-170-172-176-177-180-196.png)
 
 ## Overview
 
@@ -31,6 +31,7 @@ Six independent analyses were run on 218 candidates showing infrared excess cons
 vasco-project/
 ├── README.md
 ├── data/
+│ ├──resultados_218_candidatos.csv
 ├── notebooks/
 │ ├── Mapeo polvo estelar.ipynb
 │ ├── Estrellas Desaparecidas.ipynb
