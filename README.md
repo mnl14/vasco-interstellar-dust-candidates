@@ -10,7 +10,7 @@ Multi-wavelength characterization of 218 VASCO "vanishing star" candidates to as
 
 ## Overview
 
-The [VASCO project](https://vasconsite.wordpress.com/) (Vanishing and Appearing Sources during a Century of Observations) identified 5,399 point sources present in 1950s POSS I photographic plates but absent from modern surveys (Gaia EDR3, Pan-STARRS DR2). This work investigates whether a subset of these "vanishing" events can be explained by **interstellar dust extinction** rather than genuine astrophysical disappearance, by cross-matching against 2MASS infrared photometry and characterizing the local ISM environment.
+The [VASCO project](https://vasconsite.wordpress.com/) (Vanishing and Appearing Sources during a Century of Observations) identified 5,399 point sources present in 1950s POSS I photographic plates but absent from modern surveys (Gaia EDR3, Pan-STARRS DR2). This work investigates whether a subset of these "vanishing" events can be explained by **interstellar dust extinction** rather than genuine astrophysical disappearance, by cross-matching against 2MASS infrared photometry and characterizing the local ISM environment. Where the results was 218 candidates that can be explained by interstellar dust (this represents ~4% of these 5399 vanishing events).
 
 ## Methodology
 
